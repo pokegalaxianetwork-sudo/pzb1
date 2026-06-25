@@ -1,0 +1,5 @@
+$body mewtwo.bmd
+$anim idle idle.bmd
+$anim walk fly.bmd
+$anim fly fly.bmd
+$scale 10

@@ -1,0 +1,5 @@
+$body palkia.bmd
+$anim walk move.bmd
+$anim fly move.bmd
+$anim idle idle.bmd
+$scale 8.06

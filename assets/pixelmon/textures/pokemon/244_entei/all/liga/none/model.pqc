@@ -1,0 +1,4 @@
+$body entei.bmd
+$anim idle idle.bmd
+$anim walk move.bmd
+$scale 8

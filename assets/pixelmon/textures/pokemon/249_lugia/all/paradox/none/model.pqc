@@ -1,0 +1,5 @@
+$body model.bmd
+$anim swim swim.bmd
+$anim idleswim idleswim.bmd
+$anim idle idleland.bmd
+$scale 1.3

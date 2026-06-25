@@ -1,0 +1,100 @@
+{
+	"parent": "item/handheld",
+	"textures": {
+		"layer0": "item/bow"
+	},
+	"overrides": [
+        {
+            "predicate": {
+                "pulling": 1
+            },
+            "model": "item/bow_pulling_0"
+        },
+        {
+            "predicate": {
+                "pulling": 1,
+                "pull": 0.65
+            },
+            "model": "item/bow_pulling_1"
+        },
+        {
+            "predicate": {
+                "pulling": 1,
+                "pull": 0.9
+            },
+            "model": "item/bow_pulling_2"
+        },
+		{"predicate": {"custom_model_data":1000}, "model": "item/bow/shaman_staff"},
+        {
+            "predicate": {
+                "custom_model_data":1000,
+                "pulling": 1
+            },
+            "model": "item/bow/shaman_staff"
+        },
+        {
+            "predicate": {
+                "custom_model_data":1000,
+                "pulling": 1,
+                "pull": 0.65
+            },
+            "model": "item/bow/shaman_staff"
+        },
+        {
+            "predicate": {
+                "custom_model_data":1000,
+                "pulling": 1,
+                "pull": 0.9
+            },
+            "model": "item/bow/shaman_staff"
+        },
+		{"predicate": {"custom_model_data":1002}, "model": "item/bow/darkgalaxy_bow"},
+        {
+            "predicate": {
+                "custom_model_data":1002,
+                "pulling": 1
+            },
+            "model": "item/bow/darkgalaxy_bow_pulling_0"
+        },
+        {
+            "predicate": {
+                "custom_model_data":1002,
+                "pulling": 1,
+                "pull": 0.65
+            },
+            "model": "item/bow/darkgalaxy_bow_pulling_1"
+        },
+        {
+            "predicate": {
+                "custom_model_data":1002,
+                "pulling": 1,
+                "pull": 0.9
+            },
+            "model": "item/bow/darkgalaxy_bow_pulling_2"
+        },
+        {"predicate": {"custom_model_data":2000}, "model": "item/bow/navidad_bow"},
+        {
+            "predicate": {
+                "custom_model_data":2000,
+                "pulling": 1
+            },
+            "model": "item/bow/navidad_bow_0"
+        },
+        {
+            "predicate": {
+                "custom_model_data":2000,
+                "pulling": 1,
+                "pull": 0.65
+            },
+            "model": "item/bow/navidad_bow_1"
+        },
+        {
+            "predicate": {
+                "custom_model_data":2000,
+                "pulling": 1,
+                "pull": 0.9
+            },
+            "model": "item/bow/navidad_bow_2"
+        }
+	]
+}

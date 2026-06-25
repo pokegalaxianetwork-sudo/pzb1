@@ -1,0 +1,4 @@
+$body pixelmon:textures/pokemon/154_meganium/all/paradox/none/model.bmd
+$anim walk pixelmon:textures/pokemon/154_meganium/all/paradox/none/walk.bmd
+$anim idle pixelmon:textures/pokemon/154_meganium/all/paradox/none/idle.bmd
+$scale 3.2

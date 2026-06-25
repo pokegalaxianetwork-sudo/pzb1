@@ -1,0 +1,16 @@
+{
+    "parent": "item/handheld_rod",
+    "textures": {
+        "layer0": "pixelmon:items/superrod"
+    },
+    "overrides": [
+        {"predicate": {"custom_model_data":1000}, "model": "pixelmon:item/navidad/fishing_rod"},
+        {
+            "predicate": {
+                "custom_model_data":1000,
+                "cast": 1
+            },
+            "model": "pixelmon:item/navidad/fishing_rod_cast"
+        }
+    ]
+}

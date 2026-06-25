@@ -1,0 +1,4 @@
+$body pixelmon:textures/pokemon/2019_banevee/all/base/none/banevee.bmd
+$anim walk pixelmon:textures/pokemon/2019_banevee/all/base/none/walk.bmd
+$anim idle pixelmon:textures/pokemon/2019_banevee/all/base/none/idle.bmd
+$scale 0.85

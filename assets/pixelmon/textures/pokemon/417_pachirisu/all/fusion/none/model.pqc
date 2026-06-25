@@ -1,0 +1,4 @@
+$body pixelmon:textures/pokemon/417_pachirisu/all/fusion/none/stufirisu.bmd
+$anim walk pixelmon:textures/pokemon/417_pachirisu/all/fusion/none/walk.bmd
+$anim idle pixelmon:textures/pokemon/417_pachirisu/all/fusion/none/idle.bmd
+$scale 0.85

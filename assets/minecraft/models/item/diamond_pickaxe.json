@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:item/handheld",
+  "textures": {
+    "layer0": "minecraft:item/diamond_pickaxe"
+  },
+  
+	"overrides": [
+    {"predicate": {"custom_model_data":1000}, "model": "item/diamond_pickaxe/darkgalaxy_pickaxe"},
+    {"predicate": {"custom_model_data":2000}, "model": "item/diamond_pickaxe/navidad_pickaxe"},
+		{"predicate": {"custom_model_data":3000}, "model": "item/diamond_pickaxe/halloween_pickaxe"}
+	]
+}

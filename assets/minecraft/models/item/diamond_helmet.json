@@ -1,0 +1,11 @@
+{
+	"parent": "minecraft:item/generated",
+	"textures": {
+		"layer0": "minecraft:item/diamond_helmet"
+	},
+  
+	"overrides": [
+		{"predicate": {"custom_model_data":1000}, "model": "item/diamond_helmet/goblin_helmet"},
+		{"predicate": {"custom_model_data":2000}, "model": "item/diamond_helmet/navidad_helmet"}
+	]
+}

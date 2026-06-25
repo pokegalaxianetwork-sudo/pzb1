@@ -1,0 +1,5 @@
+$body lugia.bmd
+$anim walk move.bmd
+$anim swim move.bmd
+$anim idle idle.bmd
+$scale 4

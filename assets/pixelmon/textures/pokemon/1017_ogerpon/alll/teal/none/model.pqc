@@ -1,0 +1,4 @@
+$body model.bmd
+$anim walk walk.bmd
+$anim idle idlbe.bmd
+$scale 4

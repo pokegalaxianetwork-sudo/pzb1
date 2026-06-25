@@ -1,0 +1,5 @@
+$body kartana.bmd
+$anim walk move.bmd
+$anim idle idle.bmd
+$anim fly move.bmd
+$scale 7

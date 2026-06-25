@@ -1,0 +1,11 @@
+{
+	"parent": "minecraft:item/generated",
+	"textures": {
+		"layer0": "minecraft:item/feather"
+	},
+  
+	"overrides": [
+		{"predicate": {"custom_model_data":1000}, "model": "item/feather/arrow-right"},
+		{"predicate": {"custom_model_data":1001}, "model": "item/feather/arrow-left"}
+	]
+}

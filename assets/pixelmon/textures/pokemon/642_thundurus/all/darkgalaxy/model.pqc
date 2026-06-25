@@ -1,0 +1,4 @@
+$body thundurus.bmd
+$anim fly move.bmd
+$anim idle idle.bmd
+$scale 7

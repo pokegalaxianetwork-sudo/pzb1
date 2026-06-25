@@ -1,0 +1,4 @@
+$body kyogre.bmd
+$anim swim move.bmd
+$anim idle idle.bmd
+$scale 12

@@ -1,0 +1,4 @@
+$body pixelmon:textures/pokemon/137_porygon/all/fusion/none/model.bmd
+$anim walk pixelmon:textures/pokemon/137_porygon/all/fusion/none/walk.bmd
+$anim idle pixelmon:textures/pokemon/137_porygon/all/fusion/none/idle.bmd
+$scale 1

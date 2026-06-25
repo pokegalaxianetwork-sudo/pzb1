@@ -1,0 +1,4 @@
+$body buzzwole.bmd
+$anim idle idle.bmd
+$anim walk walk.bmd
+$scale 11

@@ -1,0 +1,21 @@
+{
+	"parent": "minecraft:item/generated",
+	"textures": {
+		"layer0": "minecraft:item/diamond_sword"
+	},
+  
+	"overrides": [
+		{"predicate": {"custom_model_data":1000}, "model": "item/diamond_sword/goblin_dagger"},
+		{"predicate": {"custom_model_data":1001}, "model": "item/diamond_sword/goblin_staff"},
+		{"predicate": {"custom_model_data":1002}, "model": "item/diamond_sword/goblin_sword"},
+		{"predicate": {"custom_model_data":1003}, "model": "item/diamond_sword/wooden_mace"},
+		{"predicate": {"custom_model_data":1004}, "model": "item/diamond_sword/shaman_staff"},
+		{"predicate": {"custom_model_data":1005}, "model": "item/diamond_sword/darkgalaxy_sword"},
+		{"predicate": {"custom_model_data":2000}, "model": "item/diamond_sword/navidad_sword"},
+		{"predicate": {"custom_model_data":2001}, "model": "item/diamond_sword/navidad_greatsword"},
+		{"predicate": {"custom_model_data":3000}, "model": "item/diamond_sword/halloween_hammer"},
+		{"predicate": {"custom_model_data":3001}, "model": "item/diamond_sword/halloween_spear"},
+		{"predicate": {"custom_model_data":3002}, "model": "item/diamond_sword/halloween_staff"},
+		{"predicate": {"custom_model_data":3003}, "model": "item/diamond_sword/halloween_sword"}
+	]
+}

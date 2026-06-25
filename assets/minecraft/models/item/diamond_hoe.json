@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:item/handheld",
+  "textures": {
+    "layer0": "minecraft:item/diamond_hoe"
+  },
+  
+	"overrides": [
+    {"predicate": {"custom_model_data":1000}, "model": "item/diamond_hoe/darkgalaxy_hoe"},
+    {"predicate": {"custom_model_data":2000}, "model": "item/diamond_hoe/navidad_scythe"},
+    {"predicate": {"custom_model_data":3000}, "model": "item/diamond_hoe/halloween_hoe"}
+	]
+}

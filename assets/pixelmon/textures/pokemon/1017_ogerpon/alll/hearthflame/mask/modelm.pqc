@@ -1,0 +1,4 @@
+$body bakerymon:textures/pokemon/1017_ogerpon/all/hearthflame/mask/mask.bmd
+$anim walk bakerymon:textures/pokemon/1017_ogerpon/all/teal/none/walk.bmd
+$anim idle bakerymon:textures/pokemon/1017_ogerpon/all/teal/none/idle.bmd
+$scale 1

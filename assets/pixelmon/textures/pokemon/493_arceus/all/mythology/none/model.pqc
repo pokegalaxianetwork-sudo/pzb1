@@ -1,0 +1,5 @@
+$body arceus.bmd
+$anim idle idle.bmd
+$anim walk move.bmd
+$anim fly move.bmd
+$scale 7

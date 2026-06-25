@@ -1,0 +1,4 @@
+$body arcanine.bmd
+$anim walk move.bmd
+$anim idle idle.bmd
+$scale 10

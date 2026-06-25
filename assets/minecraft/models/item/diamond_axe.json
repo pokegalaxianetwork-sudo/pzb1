@@ -1,0 +1,13 @@
+{
+	"parent": "minecraft:item/generated",
+	"textures": {
+		"layer0": "minecraft:item/diamond_axe"
+	},
+  
+	"overrides": [
+		{"predicate": {"custom_model_data":1000}, "model": "item/diamond_axe/goblin_axe"},
+		{"predicate": {"custom_model_data":1001}, "model": "item/diamond_axe/darkgalaxy_axe"},
+		{"predicate": {"custom_model_data":2000}, "model": "item/diamond_axe/navidad_axe"},
+		{"predicate": {"custom_model_data":3000}, "model": "item/diamond_axe/halloween_axe"}
+	]
+}
